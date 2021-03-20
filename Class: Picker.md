@@ -1,5 +1,3 @@
-[rand-picker](../README.md) / Picker
-
 # Class: Picker<T\>
 
 ## Type parameters
@@ -8,41 +6,11 @@ Name |
 :------ |
 `T` |
 
-## Table of contents
-
-### Constructors
-
-- [constructor](picker.md#constructor)
-
-### Properties
-
-- [\_data](picker.md#_data)
-- [onAfterPick](picker.md#onafterpick)
-- [options](picker.md#options)
-- [throwDart](picker.md#throwdart)
-
-### Accessors
-
-- [data](picker.md#data)
-- [length](picker.md#length)
-- [weight](picker.md#weight)
-
-### Methods
-
-- [clear](picker.md#clear)
-- [duplicate](picker.md#duplicate)
-- [getWeight](picker.md#getweight)
-- [innerRemove](picker.md#innerremove)
-- [pick](picker.md#pick)
-- [pickOne](picker.md#pickone)
-- [put](picker.md#put)
-- [remove](picker.md#remove)
-
 ## Constructors
 
 ### constructor
 
-\+ **new Picker**<T\>(`_data`: T[], `options`: PickerOptions): [*Picker*](picker.md)<T\>
+\+ **new Picker**<T\>(`_data`: T[], `options`: PickerOptions): [*Picker*](../wiki/Class:%20Picker)<T\>
 
 #### Type parameters:
 
@@ -57,7 +25,7 @@ Name | Type |
 `_data` | T[] |
 `options` | PickerOptions |
 
-**Returns:** [*Picker*](picker.md)<T\>
+**Returns:** [*Picker*](../wiki/Class:%20Picker)<T\>
 
 Defined in: [Picker.ts:5](https://github.com/ByDSA/random-picker/blob/bb84e59/src/Picker.ts#L5)
 
@@ -147,7 +115,7 @@ ___
 
 ### duplicate
 
-▸ **duplicate**(`options?`: PickerOptions): [*Picker*](picker.md)<T\>
+▸ **duplicate**(`options?`: PickerOptions): [*Picker*](../wiki/Class:%20Picker)<T\>
 
 #### Parameters:
 
@@ -155,7 +123,7 @@ Name | Type |
 :------ | :------ |
 `options?` | PickerOptions |
 
-**Returns:** [*Picker*](picker.md)<T\>
+**Returns:** [*Picker*](../wiki/Class:%20Picker)<T\>
 
 Defined in: [Picker.ts:117](https://github.com/ByDSA/random-picker/blob/bb84e59/src/Picker.ts#L117)
 
@@ -223,7 +191,7 @@ ___
 
 ### put
 
-▸ **put**(`element`: T, `weight?`: *number*): [*Picker*](picker.md)<T\>
+▸ **put**(`element`: T, `weight?`: *number*): [*Picker*](../wiki/Class:%20Picker)<T\>
 
 #### Parameters:
 
@@ -232,7 +200,7 @@ Name | Type | Default value |
 `element` | T | - |
 `weight` | *number* | 1 |
 
-**Returns:** [*Picker*](picker.md)<T\>
+**Returns:** [*Picker*](../wiki/Class:%20Picker)<T\>
 
 Defined in: [Picker.ts:44](https://github.com/ByDSA/random-picker/blob/bb84e59/src/Picker.ts#L44)
 
