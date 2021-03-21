@@ -6,46 +6,11 @@ Name |
 :------ |
 `T` |
 
-## Constructors
-
-### constructor
-
-\+ **new Picker**<T\>(`_data`: T[], `options`: [*PickerOptions*](../wiki/Home#pickeroptions)): [*Picker*](../wiki/Class:%20Picker)<T\>
-
-**`internal`** 
-
-#### Type parameters:
-
-Name |
-:------ |
-`T` |
-
-#### Parameters:
-
-Name | Type |
-:------ | :------ |
-`_data` | T[] |
-`options` | [*PickerOptions*](../wiki/Home#pickeroptions) |
-
-**Returns:** [*Picker*](../wiki/Class:%20Picker)<T\>
-
-Defined in: [Picker.ts:5](https://github.com/ByDSA/random-picker/blob/584076b/src/Picker.ts#L5)
-
 ## Properties
 
 ### \_data
 
 • `Protected` **\_data**: T[]
-
-___
-
-### onAfterPick
-
-• `Protected` **onAfterPick**: *undefined* \| (`t`: T) => *void*
-
-**`internal`** 
-
-Defined in: [Picker.ts:16](https://github.com/ByDSA/random-picker/blob/584076b/src/Picker.ts#L16)
 
 ___
 
@@ -146,25 +111,6 @@ Name | Type |
 **Returns:** *undefined* \| *number*
 
 Defined in: [Picker.ts:125](https://github.com/ByDSA/random-picker/blob/584076b/src/Picker.ts#L125)
-
-___
-
-### innerRemove
-
-▸ `Protected`**innerRemove**(`obj`: T, `index`: *number*): *null* \| T
-
-**`internal`** 
-
-#### Parameters:
-
-Name | Type |
-:------ | :------ |
-`obj` | T |
-`index` | *number* |
-
-**Returns:** *null* \| T
-
-Defined in: [Picker.ts:145](https://github.com/ByDSA/random-picker/blob/584076b/src/Picker.ts#L145)
 
 ___
 
