@@ -19,7 +19,7 @@ Name | Type |
 `sequential`? | *boolean* |
 `unique`? | *boolean* |
 
-Defined in: [PickOptions.ts:1](https://github.com/ByDSA/random-picker/blob/4284bca/src/PickOptions.ts#L1)
+Defined in: [PickOptions.ts:1](https://github.com/ByDSA/random-picker/blob/584076b/src/PickOptions.ts#L1)
 
 ___
 
@@ -34,7 +34,7 @@ Name | Type |
 `removeOnPick`? | *boolean* |
 `weighted`? | *boolean* |
 
-Defined in: [PickerOptions.ts:1](https://github.com/ByDSA/random-picker/blob/4284bca/src/PickerOptions.ts#L1)
+Defined in: [PickerOptions.ts:1](https://github.com/ByDSA/random-picker/blob/584076b/src/PickerOptions.ts#L1)
 
 ## Functions
 
@@ -57,4 +57,4 @@ Name | Type |
 
 **Returns:** [*Picker*](../wiki/Class:%20Picker)<T\>
 
-Defined in: [CreatePicker.ts:6](https://github.com/ByDSA/random-picker/blob/4284bca/src/CreatePicker.ts#L6)
+Defined in: [CreatePicker.ts:6](https://github.com/ByDSA/random-picker/blob/584076b/src/CreatePicker.ts#L6)
