@@ -10,7 +10,7 @@ Name |
 
 ### constructor
 
-\+ **new Picker**<T\>(`_data`: T[], `options`: PickerOptions): [*Picker*](../wiki/Class:%20Picker)<T\>
+\+ **new Picker**<T\>(`_data`: T[], `options`: [*PickerOptions*](../wiki/Home#pickeroptions)): [*Picker*](../wiki/Class:%20Picker)<T\>
 
 #### Type parameters:
 
@@ -23,11 +23,11 @@ Name |
 Name | Type |
 :------ | :------ |
 `_data` | T[] |
-`options` | PickerOptions |
+`options` | [*PickerOptions*](../wiki/Home#pickeroptions) |
 
 **Returns:** [*Picker*](../wiki/Class:%20Picker)<T\>
 
-Defined in: [Picker.ts:5](https://github.com/ByDSA/random-picker/blob/bb84e59/src/Picker.ts#L5)
+Defined in: [Picker.ts:5](https://github.com/ByDSA/random-picker/blob/4284bca/src/Picker.ts#L5)
 
 ## Properties
 
@@ -41,13 +41,13 @@ ___
 
 • `Protected` **onAfterPick**: *undefined* \| (`t`: T) => *void*
 
-Defined in: [Picker.ts:14](https://github.com/ByDSA/random-picker/blob/bb84e59/src/Picker.ts#L14)
+Defined in: [Picker.ts:14](https://github.com/ByDSA/random-picker/blob/4284bca/src/Picker.ts#L14)
 
 ___
 
 ### options
 
-• `Protected` **options**: PickerOptions
+• `Protected` **options**: [*PickerOptions*](../wiki/Home#pickeroptions)
 
 ___
 
@@ -67,9 +67,9 @@ Name | Type |
 
 **Returns:** *undefined* \| T
 
-Defined in: [Picker.ts:16](https://github.com/ByDSA/random-picker/blob/bb84e59/src/Picker.ts#L16)
+Defined in: [Picker.ts:16](https://github.com/ByDSA/random-picker/blob/4284bca/src/Picker.ts#L16)
 
-Defined in: [Picker.ts:16](https://github.com/ByDSA/random-picker/blob/bb84e59/src/Picker.ts#L16)
+Defined in: [Picker.ts:16](https://github.com/ByDSA/random-picker/blob/4284bca/src/Picker.ts#L16)
 
 ## Accessors
 
@@ -79,7 +79,7 @@ Defined in: [Picker.ts:16](https://github.com/ByDSA/random-picker/blob/bb84e59/s
 
 **Returns:** readonly T[]
 
-Defined in: [Picker.ts:10](https://github.com/ByDSA/random-picker/blob/bb84e59/src/Picker.ts#L10)
+Defined in: [Picker.ts:10](https://github.com/ByDSA/random-picker/blob/4284bca/src/Picker.ts#L10)
 
 ___
 
@@ -89,7 +89,7 @@ ___
 
 **Returns:** *number*
 
-Defined in: [Picker.ts:146](https://github.com/ByDSA/random-picker/blob/bb84e59/src/Picker.ts#L146)
+Defined in: [Picker.ts:146](https://github.com/ByDSA/random-picker/blob/4284bca/src/Picker.ts#L146)
 
 ___
 
@@ -99,7 +99,7 @@ ___
 
 **Returns:** *number*
 
-Defined in: [Picker.ts:42](https://github.com/ByDSA/random-picker/blob/bb84e59/src/Picker.ts#L42)
+Defined in: [Picker.ts:42](https://github.com/ByDSA/random-picker/blob/4284bca/src/Picker.ts#L42)
 
 ## Methods
 
@@ -109,23 +109,23 @@ Defined in: [Picker.ts:42](https://github.com/ByDSA/random-picker/blob/bb84e59/s
 
 **Returns:** *void*
 
-Defined in: [Picker.ts:138](https://github.com/ByDSA/random-picker/blob/bb84e59/src/Picker.ts#L138)
+Defined in: [Picker.ts:138](https://github.com/ByDSA/random-picker/blob/4284bca/src/Picker.ts#L138)
 
 ___
 
 ### duplicate
 
-▸ **duplicate**(`options?`: PickerOptions): [*Picker*](../wiki/Class:%20Picker)<T\>
+▸ **duplicate**(`options?`: [*PickerOptions*](../wiki/Home#pickeroptions)): [*Picker*](../wiki/Class:%20Picker)<T\>
 
 #### Parameters:
 
 Name | Type |
 :------ | :------ |
-`options?` | PickerOptions |
+`options?` | [*PickerOptions*](../wiki/Home#pickeroptions) |
 
 **Returns:** [*Picker*](../wiki/Class:%20Picker)<T\>
 
-Defined in: [Picker.ts:117](https://github.com/ByDSA/random-picker/blob/bb84e59/src/Picker.ts#L117)
+Defined in: [Picker.ts:117](https://github.com/ByDSA/random-picker/blob/4284bca/src/Picker.ts#L117)
 
 ___
 
@@ -141,7 +141,7 @@ Name | Type |
 
 **Returns:** *undefined* \| *number*
 
-Defined in: [Picker.ts:123](https://github.com/ByDSA/random-picker/blob/bb84e59/src/Picker.ts#L123)
+Defined in: [Picker.ts:123](https://github.com/ByDSA/random-picker/blob/4284bca/src/Picker.ts#L123)
 
 ___
 
@@ -158,24 +158,24 @@ Name | Type |
 
 **Returns:** *null* \| T
 
-Defined in: [Picker.ts:142](https://github.com/ByDSA/random-picker/blob/bb84e59/src/Picker.ts#L142)
+Defined in: [Picker.ts:142](https://github.com/ByDSA/random-picker/blob/4284bca/src/Picker.ts#L142)
 
 ___
 
 ### pick
 
-▸ **pick**(`n?`: *number*, `options?`: PickOptions): T[]
+▸ **pick**(`n?`: *number*, `options?`: [*PickOptions*](../wiki/Home#pickoptions)): T[]
 
 #### Parameters:
 
 Name | Type | Default value |
 :------ | :------ | :------ |
 `n` | *number* | 1 |
-`options` | PickOptions | - |
+`options` | [*PickOptions*](../wiki/Home#pickoptions) | - |
 
 **Returns:** T[]
 
-Defined in: [Picker.ts:50](https://github.com/ByDSA/random-picker/blob/bb84e59/src/Picker.ts#L50)
+Defined in: [Picker.ts:50](https://github.com/ByDSA/random-picker/blob/4284bca/src/Picker.ts#L50)
 
 ___
 
@@ -185,7 +185,7 @@ ___
 
 **Returns:** *undefined* \| T
 
-Defined in: [Picker.ts:18](https://github.com/ByDSA/random-picker/blob/bb84e59/src/Picker.ts#L18)
+Defined in: [Picker.ts:18](https://github.com/ByDSA/random-picker/blob/4284bca/src/Picker.ts#L18)
 
 ___
 
@@ -202,7 +202,7 @@ Name | Type | Default value |
 
 **Returns:** [*Picker*](../wiki/Class:%20Picker)<T\>
 
-Defined in: [Picker.ts:44](https://github.com/ByDSA/random-picker/blob/bb84e59/src/Picker.ts#L44)
+Defined in: [Picker.ts:44](https://github.com/ByDSA/random-picker/blob/4284bca/src/Picker.ts#L44)
 
 ___
 
@@ -218,4 +218,4 @@ Name | Type |
 
 **Returns:** *null* \| T
 
-Defined in: [Picker.ts:130](https://github.com/ByDSA/random-picker/blob/bb84e59/src/Picker.ts#L130)
+Defined in: [Picker.ts:130](https://github.com/ByDSA/random-picker/blob/4284bca/src/Picker.ts#L130)

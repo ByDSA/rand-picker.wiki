@@ -6,11 +6,41 @@
 
 - [Picker](../wiki/Class:%20Picker)
 
+## Type aliases
+
+### PickOptions
+
+Ƭ **PickOptions**: *object*
+
+#### Type declaration:
+
+Name | Type |
+:------ | :------ |
+`sequential`? | *boolean* |
+`unique`? | *boolean* |
+
+Defined in: [PickOptions.ts:1](https://github.com/ByDSA/random-picker/blob/4284bca/src/PickOptions.ts#L1)
+
+___
+
+### PickerOptions
+
+Ƭ **PickerOptions**: *object*
+
+#### Type declaration:
+
+Name | Type |
+:------ | :------ |
+`removeOnPick`? | *boolean* |
+`weighted`? | *boolean* |
+
+Defined in: [PickerOptions.ts:1](https://github.com/ByDSA/random-picker/blob/4284bca/src/PickerOptions.ts#L1)
+
 ## Functions
 
 ### newPicker
 
-▸ **newPicker**<T\>(`data?`: T[], `options?`: PickerOptions): [*Picker*](../wiki/Class:%20Picker)<T\>
+▸ **newPicker**<T\>(`data?`: T[], `options?`: [*PickerOptions*](../wiki/Home#pickeroptions)): [*Picker*](../wiki/Class:%20Picker)<T\>
 
 #### Type parameters:
 
@@ -23,8 +53,8 @@ Name | Default |
 Name | Type |
 :------ | :------ |
 `data` | T[] |
-`options?` | PickerOptions |
+`options?` | [*PickerOptions*](../wiki/Home#pickeroptions) |
 
 **Returns:** [*Picker*](../wiki/Class:%20Picker)<T\>
 
-Defined in: [CreatePicker.ts:6](https://github.com/ByDSA/random-picker/blob/bb84e59/src/CreatePicker.ts#L6)
+Defined in: [CreatePicker.ts:6](https://github.com/ByDSA/random-picker/blob/4284bca/src/CreatePicker.ts#L6)
