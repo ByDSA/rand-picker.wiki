@@ -1,10 +1,14 @@
-[rand-picker v1.1.0](../wiki/Home) / Picker
+[rand-picker v2.1.0](../wiki/Home) / Picker
 
-# Class: `abstract` Picker\<T\>
+# Class: Picker\<T\>
 
 ## Type parameters
 
 • **T**
+
+## Implements
+
+- `Picker`\<`T`\>
 
 ## Properties
 
@@ -12,41 +16,27 @@
 
 > **onAfterPick**: `undefined` \| (`t`) => `void`
 
-#### Source
+#### Implementation of
 
-[Picker.ts:21](https://github.com/ByDSA/rand-picker/blob/54da4774d54ed1647ab70e28e9e3b61f853b4fc8/src/Picker.ts#L21)
-
-***
-
-### throwDart()
-
-> `abstract` **throwDart**: (`dart`) => `undefined` \| `T`
-
-#### Parameters
-
-• **dart**: `number`
-
-#### Returns
-
-`undefined` \| `T`
+`IPicker.onAfterPick`
 
 #### Source
 
-[Picker.ts:23](https://github.com/ByDSA/rand-picker/blob/54da4774d54ed1647ab70e28e9e3b61f853b4fc8/src/Picker.ts#L23)
+[SimplePicker/Picker.ts:45](https://github.com/ByDSA/rand-picker/blob/2ad687ea373ddbdeb06efb81b7e4447eb3a6bf72/src/SimplePicker/Picker.ts#L45)
 
 ## Accessors
 
 ### data
 
-> `get` **data**(): readonly `T`[]
+> `get` **data**(): `T`[]
 
 #### Returns
 
-readonly `T`[]
+`T`[]
 
 #### Source
 
-[Picker.ts:17](https://github.com/ByDSA/rand-picker/blob/54da4774d54ed1647ab70e28e9e3b61f853b4fc8/src/Picker.ts#L17)
+[SimplePicker/Picker.ts:106](https://github.com/ByDSA/rand-picker/blob/2ad687ea373ddbdeb06efb81b7e4447eb3a6bf72/src/SimplePicker/Picker.ts#L106)
 
 ***
 
@@ -60,21 +50,21 @@ readonly `T`[]
 
 #### Source
 
-[Picker.ts:174](https://github.com/ByDSA/rand-picker/blob/54da4774d54ed1647ab70e28e9e3b61f853b4fc8/src/Picker.ts#L174)
+[SimplePicker/Picker.ts:91](https://github.com/ByDSA/rand-picker/blob/2ad687ea373ddbdeb06efb81b7e4447eb3a6bf72/src/SimplePicker/Picker.ts#L91)
 
 ***
 
-### weight
+### options
 
-> `get` `abstract` **weight**(): `number`
+> `get` **options**(): `Readonly`\<`Required`\<[`PickerOptions`](../wiki/Type.PickerOptions)\>\>
 
 #### Returns
 
-`number`
+`Readonly`\<`Required`\<[`PickerOptions`](../wiki/Type.PickerOptions)\>\>
 
 #### Source
 
-[Picker.ts:52](https://github.com/ByDSA/rand-picker/blob/54da4774d54ed1647ab70e28e9e3b61f853b4fc8/src/Picker.ts#L52)
+[SimplePicker/Picker.ts:111](https://github.com/ByDSA/rand-picker/blob/2ad687ea373ddbdeb06efb81b7e4447eb3a6bf72/src/SimplePicker/Picker.ts#L111)
 
 ## Methods
 
@@ -86,9 +76,13 @@ readonly `T`[]
 
 `void`
 
+#### Implementation of
+
+`IPicker.clear`
+
 #### Source
 
-[Picker.ts:164](https://github.com/ByDSA/rand-picker/blob/54da4774d54ed1647ab70e28e9e3b61f853b4fc8/src/Picker.ts#L164)
+[SimplePicker/Picker.ts:85](https://github.com/ByDSA/rand-picker/blob/2ad687ea373ddbdeb06efb81b7e4447eb3a6bf72/src/SimplePicker/Picker.ts#L85)
 
 ***
 
@@ -106,25 +100,29 @@ readonly `T`[]
 
 #### Source
 
-[Picker.ts:138](https://github.com/ByDSA/rand-picker/blob/54da4774d54ed1647ab70e28e9e3b61f853b4fc8/src/Picker.ts#L138)
+[SimplePicker/Picker.ts:95](https://github.com/ByDSA/rand-picker/blob/2ad687ea373ddbdeb06efb81b7e4447eb3a6bf72/src/SimplePicker/Picker.ts#L95)
 
 ***
 
-### getWeight()
+### filter()
 
-> **getWeight**(`obj`): `undefined` \| `number`
+> **filter**(...`filters`): `T`[]
 
 #### Parameters
 
-• **obj**: `T`
+• ...**filters**: `Filter`\<`T`\>[]
 
 #### Returns
 
-`undefined` \| `number`
+`T`[]
+
+#### Implementation of
+
+`IPicker.filter`
 
 #### Source
 
-[Picker.ts:148](https://github.com/ByDSA/rand-picker/blob/54da4774d54ed1647ab70e28e9e3b61f853b4fc8/src/Picker.ts#L148)
+[SimplePicker/Picker.ts:28](https://github.com/ByDSA/rand-picker/blob/2ad687ea373ddbdeb06efb81b7e4447eb3a6bf72/src/SimplePicker/Picker.ts#L28)
 
 ***
 
@@ -136,41 +134,51 @@ readonly `T`[]
 
 • **n**: `number`= `1`
 
-• **options**: [`PickOptions`](../wiki/Type.PickOptions)= `DefaultPickOptions`
+• **options**: [`PickOptions`](../wiki/Type.PickOptions)\<`T`\>= `DefaultPickOptions`
 
 #### Returns
 
 `T`[]
 
+#### Implementation of
+
+`IPicker.pick`
+
 #### Source
 
-[Picker.ts:61](https://github.com/ByDSA/rand-picker/blob/54da4774d54ed1647ab70e28e9e3b61f853b4fc8/src/Picker.ts#L61)
+[SimplePicker/Picker.ts:47](https://github.com/ByDSA/rand-picker/blob/2ad687ea373ddbdeb06efb81b7e4447eb3a6bf72/src/SimplePicker/Picker.ts#L47)
 
 ***
 
 ### pickOne()
 
-> **pickOne**(): `undefined` \| `T`
+> **pickOne**(`options`?): `undefined` \| `T`
+
+#### Parameters
+
+• **options?**: [`PickOptions`](../wiki/Type.PickOptions)\<`T`\>
 
 #### Returns
 
 `undefined` \| `T`
 
+#### Implementation of
+
+`IPicker.pickOne`
+
 #### Source
 
-[Picker.ts:25](https://github.com/ByDSA/rand-picker/blob/54da4774d54ed1647ab70e28e9e3b61f853b4fc8/src/Picker.ts#L25)
+[SimplePicker/Picker.ts:65](https://github.com/ByDSA/rand-picker/blob/2ad687ea373ddbdeb06efb81b7e4447eb3a6bf72/src/SimplePicker/Picker.ts#L65)
 
 ***
 
 ### put()
 
-> **put**(`element`, `_weight`): [`Picker`](../wiki/Class.Picker)\<`T`\>
+> **put**(`item`): [`Picker`](../wiki/Class.Picker)\<`T`\>
 
 #### Parameters
 
-• **element**: `T`
-
-• **\_weight**: `number`= `1`
+• **item**: `T`
 
 #### Returns
 
@@ -178,13 +186,13 @@ readonly `T`[]
 
 #### Source
 
-[Picker.ts:54](https://github.com/ByDSA/rand-picker/blob/54da4774d54ed1647ab70e28e9e3b61f853b4fc8/src/Picker.ts#L54)
+[SimplePicker/Picker.ts:69](https://github.com/ByDSA/rand-picker/blob/2ad687ea373ddbdeb06efb81b7e4447eb3a6bf72/src/SimplePicker/Picker.ts#L69)
 
 ***
 
 ### remove()
 
-> **remove**(`obj`): `null` \| `T`
+> **remove**(`obj`): `undefined` \| `T`
 
 #### Parameters
 
@@ -192,8 +200,12 @@ readonly `T`[]
 
 #### Returns
 
-`null` \| `T`
+`undefined` \| `T`
+
+#### Implementation of
+
+`IPicker.remove`
 
 #### Source
 
-[Picker.ts:155](https://github.com/ByDSA/rand-picker/blob/54da4774d54ed1647ab70e28e9e3b61f853b4fc8/src/Picker.ts#L155)
+[SimplePicker/Picker.ts:76](https://github.com/ByDSA/rand-picker/blob/2ad687ea373ddbdeb06efb81b7e4447eb3a6bf72/src/SimplePicker/Picker.ts#L76)

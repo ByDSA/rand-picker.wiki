@@ -1,10 +1,18 @@
-[rand-picker v1.1.0](../wiki/Home) / PickOptions
+[rand-picker v2.1.0](../wiki/Home) / PickOptions
 
-# Type alias: PickOptions
+# Type alias: PickOptions\<T\>
 
-> **PickOptions**: `object`
+> **PickOptions**\<`T`\>: `object`
+
+## Type parameters
+
+• **T**
 
 ## Type declaration
+
+### filters?
+
+> `optional` **filters**: `Filter`\<`T`\>[]
 
 ### sequential?
 
@@ -16,4 +24,4 @@
 
 ## Source
 
-[PickOptions.ts:1](https://github.com/ByDSA/rand-picker/blob/54da4774d54ed1647ab70e28e9e3b61f853b4fc8/src/PickOptions.ts#L1)
+[PickOptions.ts:3](https://github.com/ByDSA/rand-picker/blob/2ad687ea373ddbdeb06efb81b7e4447eb3a6bf72/src/PickOptions.ts#L3)

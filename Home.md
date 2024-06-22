@@ -1,8 +1,13 @@
-# rand-picker v1.1.0
+# rand-picker v2.1.0
+
+## Enumerations
+
+- [RandomMode](../wiki/Enumeration.RandomMode)
 
 ## Classes
 
 - [Picker](../wiki/Class.Picker)
+- [WeightPicker](../wiki/Class.WeightPicker)
 
 ## Type Aliases
 
@@ -11,4 +16,5 @@
 
 ## Functions
 
-- [newPicker](../wiki/Function.newPicker)
+- [throwDart](../wiki/Function.throwDart)
+- [weightPickerThrowDart](../wiki/Function.weightPickerThrowDart)
